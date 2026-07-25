@@ -40,4 +40,4 @@ BCA Student | Data Analytics Enthusiast
 
 ## 📷 Dashboard Preview
 
-![HR Recruitment Dashboard](dashboard.png)
+![HR Recruitment Dashboard](HR Requrement Dashboard.png)
